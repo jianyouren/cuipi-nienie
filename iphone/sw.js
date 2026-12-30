@@ -1,7 +1,7 @@
 // This worker is scoped to the published game directory. Never cache
 // other pages, user navigation parameters or requests outside the game.
 const prefix='cuipi-grip-page-'
-const version='1d9580d2d7a3'
+const version='1f601e982f66'
 const key=prefix+version
 const root=self.registration.scope
 const page=new URL(root)
